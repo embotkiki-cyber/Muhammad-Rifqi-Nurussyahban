@@ -120,10 +120,14 @@
         <div class="glass-card rounded-3xl p-4 sm:p-5 shadow-2xl">
           <div class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-slate-800 to-slate-950 aspect-[3/4] flex items-center justify-center border border-white/10">
             <img
-              src="Potret%20Pria%20Muda%20dengan%20Jaket%20Gelap.png"
+              src="profil.png"
               alt="Foto Profil Muhammad Rifqi Nurussyahban"
               class="w-full h-full object-cover object-top"
+              onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'profil.jpg'; } else { this.style.display = 'none'; this.nextElementSibling.classList.remove('hidden'); }"
             />
+            <div class="hidden p-6 text-center text-xs text-slate-400">
+              Pastikan file <code class="text-cyan-300">profil.png</code> atau <code class="text-cyan-300">profil.jpg</code> ada di folder utama sejajar dengan <code class="text-cyan-300">index.html</code>.
+            </div>
           </div>
           <div class="mt-4 flex items-center justify-between text-xs text-slate-300 px-1">
             <span>Domisili: Depok, Jawa Barat, Indonesia</span>
